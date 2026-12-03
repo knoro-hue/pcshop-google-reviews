@@ -1,5 +1,7 @@
 # pcshop-google-reviews
 
+**📊 ビューアー: [REPORT.md](REPORT.md)**（毎週月曜に自動更新）
+
 ドスパラ / パソコン工房 / アプライド / ソフマップ / ツクモ 各店の Google ★評価・口コミ件数を
 Google Places API (New) で毎週取得し、`data/reviews.csv` に追記する。
 
