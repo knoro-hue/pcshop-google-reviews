@@ -68,6 +68,16 @@ def text_search(query):
         time.sleep(2)
 
 
+def is_store(name, addr, keywords):
+    """店舗名がチェーン名で始まり、住所が国内の都道府県を含むものだけ店舗とみなす。"""
+    n = name.strip().lower()
+    if not any(n.startswith(k.lower()) for k in keywords):
+        return False  # 例: 日本アプライドテクノロジ（別会社）を除外
+    if "株式会社" in name:
+        return False  # 本社・法人登録を除外
+    return any(p in addr for p in PREFS)
+
+
 def load_stores():
     if not STORES.exists():
         return {}
@@ -82,9 +92,7 @@ def discover():
             for p in text_search(f"{chain} {pref}"):
                 name = p.get("displayName", {}).get("text", "")
                 addr = p.get("formattedAddress", "")
-                if not any(k.lower() in name.lower() for k in keywords):
-                    continue
-                if "日本" not in addr:
+                if not is_store(name, addr, keywords):
                     continue
                 if p["id"] not in stores:
                     stores[p["id"]] = {
