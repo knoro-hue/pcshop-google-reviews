@@ -1,6 +1,6 @@
 # Google口コミ レポート
 
-最終取得日: **2026-12-04**　/　取得回数: 2回　/　比較対象: 2026-12-03
+最終取得日: **2026-12-07**　/　取得回数: 3回　/　比較対象: 2026-12-04
 
 ※ `data/reviews.csv` から自動生成。毎週月曜に更新。
 
@@ -8,11 +8,11 @@
 
 | チェーン | 店舗数 | 平均★ | 加重★ | 前回比★ | 口コミ計 | 前回比件数 | 1店平均 |
 |---|--:|--:|--:|--:|--:|--:|--:|
-| アプライド | 28 | 4.33 | 4.32 | +0.00 | 24,252 | +4 | 866 |
-| パソコン工房 | 66 | 3.77 | 3.76 | -0.00 | 21,272 | ±0 | 322 |
-| ドスパラ | 42 | 4.17 | 4.08 | +0.00 | 17,296 | +9 | 412 |
-| ソフマップ | 16 | 3.58 | 3.71 | ±0 | 10,380 | ±0 | 649 |
-| ツクモ | 7 | 4.29 | 4.28 | +0.00 | 6,493 | +1 | 928 |
+| アプライド | 28 | 4.33 | 4.32 | +0.00 | 24,281 | +29 | 867 |
+| パソコン工房 | 66 | 3.77 | 3.76 | +0.00 | 21,279 | +7 | 322 |
+| ドスパラ | 42 | 4.17 | 4.08 | +0.00 | 17,347 | +51 | 413 |
+| ソフマップ | 16 | 3.58 | 3.71 | +0.00 | 10,382 | +2 | 649 |
+| ツクモ | 7 | 4.30 | 4.28 | +0.00 | 6,498 | +5 | 928 |
 
 加重★ = 口コミ件数で重み付けした平均★
 
@@ -22,6 +22,7 @@
 
 | 日付 | ドスパラ | パソコン工房 | アプライド | ソフマップ | ツクモ |
 |---|--:|--:|--:|--:|--:|
+| 2026-12-07 | 17,347 | 21,279 | 24,281 | 10,382 | 6,498 |
 | 2026-12-04 | 17,296 | 21,272 | 24,252 | 10,380 | 6,493 |
 | 2026-12-03 | 17,287 | 21,272 | 24,248 | 10,380 | 6,492 |
 
@@ -29,6 +30,7 @@
 
 | 日付 | ドスパラ | パソコン工房 | アプライド | ソフマップ | ツクモ |
 |---|--:|--:|--:|--:|--:|
+| 2026-12-07 | 4.08 | 3.76 | 4.32 | 3.71 | 4.28 |
 | 2026-12-04 | 4.08 | 3.76 | 4.32 | 3.71 | 4.28 |
 | 2026-12-03 | 4.08 | 3.76 | 4.31 | 3.71 | 4.28 |
 
@@ -39,17 +41,17 @@
 ```mermaid
 xychart-beta
   title "ドスパラ 口コミ件数"
-  x-axis ["12-03", "12-04"]
-  y-axis 16941 --> 17642
-  line [17287, 17296]
+  x-axis ["12-03", "12-04", "12-07"]
+  y-axis 16941 --> 17694
+  line [17287, 17296, 17347]
 ```
 
 ```mermaid
 xychart-beta
   title "ドスパラ 加重★"
-  x-axis ["12-03", "12-04"]
+  x-axis ["12-03", "12-04", "12-07"]
   y-axis 3 --> 5
-  line [4.08, 4.08]
+  line [4.08, 4.08, 4.08]
 ```
 
 #### パソコン工房
@@ -57,17 +59,17 @@ xychart-beta
 ```mermaid
 xychart-beta
   title "パソコン工房 口コミ件数"
-  x-axis ["12-03", "12-04"]
-  y-axis 20846 --> 21698
-  line [21272, 21272]
+  x-axis ["12-03", "12-04", "12-07"]
+  y-axis 20846 --> 21705
+  line [21272, 21272, 21279]
 ```
 
 ```mermaid
 xychart-beta
   title "パソコン工房 加重★"
-  x-axis ["12-03", "12-04"]
+  x-axis ["12-03", "12-04", "12-07"]
   y-axis 3 --> 5
-  line [3.76, 3.76]
+  line [3.76, 3.76, 3.76]
 ```
 
 #### アプライド
@@ -75,17 +77,17 @@ xychart-beta
 ```mermaid
 xychart-beta
   title "アプライド 口コミ件数"
-  x-axis ["12-03", "12-04"]
-  y-axis 23763 --> 24738
-  line [24248, 24252]
+  x-axis ["12-03", "12-04", "12-07"]
+  y-axis 23763 --> 24767
+  line [24248, 24252, 24281]
 ```
 
 ```mermaid
 xychart-beta
   title "アプライド 加重★"
-  x-axis ["12-03", "12-04"]
+  x-axis ["12-03", "12-04", "12-07"]
   y-axis 3 --> 5
-  line [4.31, 4.32]
+  line [4.31, 4.32, 4.32]
 ```
 
 #### ソフマップ
@@ -93,17 +95,17 @@ xychart-beta
 ```mermaid
 xychart-beta
   title "ソフマップ 口コミ件数"
-  x-axis ["12-03", "12-04"]
-  y-axis 10172 --> 10588
-  line [10380, 10380]
+  x-axis ["12-03", "12-04", "12-07"]
+  y-axis 10172 --> 10590
+  line [10380, 10380, 10382]
 ```
 
 ```mermaid
 xychart-beta
   title "ソフマップ 加重★"
-  x-axis ["12-03", "12-04"]
+  x-axis ["12-03", "12-04", "12-07"]
   y-axis 3 --> 5
-  line [3.71, 3.71]
+  line [3.71, 3.71, 3.71]
 ```
 
 #### ツクモ
@@ -111,17 +113,17 @@ xychart-beta
 ```mermaid
 xychart-beta
   title "ツクモ 口コミ件数"
-  x-axis ["12-03", "12-04"]
-  y-axis 6362 --> 6623
-  line [6492, 6493]
+  x-axis ["12-03", "12-04", "12-07"]
+  y-axis 6362 --> 6628
+  line [6492, 6493, 6498]
 ```
 
 ```mermaid
 xychart-beta
   title "ツクモ 加重★"
-  x-axis ["12-03", "12-04"]
+  x-axis ["12-03", "12-04", "12-07"]
   y-axis 3 --> 5
-  line [4.28, 4.28]
+  line [4.28, 4.28, 4.28]
 ```
 
 ## 店舗別（最新）
@@ -130,63 +132,63 @@ xychart-beta
 
 | 店舗 | ★ | 口コミ | 増加 |
 |---|--:|--:|--:|
-| アプライド仙台店 | 4.8 | 306 | +3 |
-| アプライド 宮崎店 | 4.5 | 1,174 | +1 |
-| TSUKUMO eX. | 4.3 | 2,236 | +1 |
-| ドスパラ川崎店 | 3.9 | 541 | +1 |
-| ドスパラ座間相武台店 | 4.2 | 318 | +1 |
-| ドスパラ水戸赤塚店 | 4.1 | 228 | +1 |
-| ドスパラ大阪・なんば店 | 4.1 | 1,733 | +1 |
-| ドスパラ京都店 | 4.0 | 423 | +1 |
-| ドスパラ徳島住吉店 | 4.6 | 132 | +1 |
-| ドスパラ佐賀南部バイパス店 | 4.8 | 262 | +1 |
+| アプライド豊田店 | 4.6 | 154 | +9 |
+| アプライド京都店 | 4.4 | 935 | +7 |
+| ドスパラ前橋インターアカマル店 | 4.1 | 270 | +6 |
+| ドスパラ徳島住吉店 | 4.6 | 138 | +6 |
+| アプライド仙台店 | 4.8 | 311 | +5 |
+| ドスパラ秋葉原本店 | 4.1 | 3,056 | +4 |
+| ドスパラ宇都宮鶴田店 | 4.6 | 362 | +4 |
+| ドスパラ鹿児島アクロスプラザ与次郎店 | 4.4 | 99 | +4 |
+| ドスパラ浦添城間店 | 4.3 | 252 | +4 |
+| ドスパラ福井日之出店 | 4.3 | 87 | +4 |
 
 <details><summary><b>ドスパラ</b>（42店）</summary>
 
 | 店舗 | ★ | 前回比★ | 口コミ | 前回比件数 | 地図 |
 |---|--:|--:|--:|--:|---|
-| ドスパラ秋葉原本店 | 4.1 | ±0 | 3,052 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJG625yR2MGGARCLufMqew0Co) |
-| ドスパラ大阪・なんば店 | 4.1 | ±0 | 1,733 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJU_qh7GnnAGARARyqbNTYBhc) |
-| ドスパラ横浜駅前店 | 3.7 | ±0 | 1,044 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJxfO3hg1cGGARzgwDXB0rbb4) |
-| ドスパラ札幌店 | 4.0 | ±0 | 874 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJW_Si_AopC18Rr7vFP2ykI0k) |
-| ドスパラ名古屋・大須店 | 3.9 | ±0 | 841 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJb5bLhcxwA2ARF-e5kOr8Bi0) |
+| ドスパラ秋葉原本店 | 4.1 | ±0 | 3,056 | +4 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJG625yR2MGGARCLufMqew0Co) |
+| ドスパラ大阪・なんば店 | 4.1 | ±0 | 1,734 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJU_qh7GnnAGARARyqbNTYBhc) |
+| ドスパラ横浜駅前店 | 3.7 | ±0 | 1,046 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJxfO3hg1cGGARzgwDXB0rbb4) |
+| ドスパラ札幌店 | 4.0 | ±0 | 877 | +3 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJW_Si_AopC18Rr7vFP2ykI0k) |
+| ドスパラ名古屋・大須店 | 3.9 | ±0 | 842 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJb5bLhcxwA2ARF-e5kOr8Bi0) |
 | ドスパラ千葉店 | 4.1 | ±0 | 673 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJrfDjYbGEImARuf_sGHwOr5M) |
-| ドスパラ博多店 | 4.1 | ±0 | 616 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJaybsS8iRQTURNhGsquICpf8) |
+| ドスパラ博多店 | 4.1 | ±0 | 617 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJaybsS8iRQTURNhGsquICpf8) |
 | ドスパラ仙台店 | 4.0 | ±0 | 593 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJZxNsehkoil8Rt42MQjgEtyA) |
-| ドスパラ川崎店 | 3.9 | ±0 | 541 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ2w8FrKJgGGARcn17skHzgvQ) |
+| ドスパラ川崎店 | 3.9 | ±0 | 541 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ2w8FrKJgGGARcn17skHzgvQ) |
 | ドスパラ大宮店 | 3.8 | ±0 | 494 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJWwc2xkbBGGAREIOkTf4-0M0) |
-| ドスパラ八王子店 | 3.9 | ±0 | 449 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJF8vBud4dGWARc5Auvvxlb4w) |
-| ドスパラ京都店 | 4.0 | ±0 | 423 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJPcQ7BL4IAWARcu12K4Xkyts) |
-| ドスパラ宇都宮鶴田店 | 4.6 | ±0 | 358 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJbehIGRdpH2ARHocqBgxy_Wo) |
-| ドスパラ浜松店 | 4.0 | ±0 | 355 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJAVG2zbLfGmARPVRFsWPncHk) |
+| ドスパラ八王子店 | 3.9 | ±0 | 450 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJF8vBud4dGWARc5Auvvxlb4w) |
+| ドスパラ京都店 | 4.0 | ±0 | 423 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJPcQ7BL4IAWARcu12K4Xkyts) |
+| ドスパラ宇都宮鶴田店 | 4.6 | ±0 | 362 | +4 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJbehIGRdpH2ARHocqBgxy_Wo) |
+| ドスパラ浜松店 | 4.0 | ±0 | 356 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJAVG2zbLfGmARPVRFsWPncHk) |
 | ドスパラ広島店 | 4.0 | ±0 | 352 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJVU5bVQyiWjURqpsApHZbK1A) |
 | ドスパラ神戸・三宮店 | 3.8 | ±0 | 343 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJo_RM9_qOAGARUrk4JHP9FOs) |
 | ドスパラ新潟店 | 3.8 | ±0 | 323 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJY9XCWXPJ9F8RydBmdmCdASA) |
-| ドスパラ座間相武台店 | 4.2 | ±0 | 318 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJw95QG27_GGARfSYGe3IYjT0) |
+| ドスパラ座間相武台店 | 4.2 | ±0 | 318 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJw95QG27_GGARfSYGe3IYjT0) |
+| ドスパラ前橋インターアカマル店 | 4.1 | ±0 | 270 | +6 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ8dhfxCSNHmARN0FuHXsoNNs) |
 | ドスパラ町田店 | 3.9 | ±0 | 268 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJeftzPkv5GGARZ31AZEgpGO0) |
-| ドスパラ前橋インターアカマル店 | 4.1 | ±0 | 264 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ8dhfxCSNHmARN0FuHXsoNNs) |
-| ドスパラ佐賀南部バイパス店 | 4.8 | ±0 | 262 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ_b1tVCXLQTURpOfqt9-PMqk) |
-| ドスパラ浦添城間店 | 4.3 | ±0 | 248 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJHT92bQhr5TQRxaxA-Gv839o) |
+| ドスパラ佐賀南部バイパス店 | 4.8 | ±0 | 264 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ_b1tVCXLQTURpOfqt9-PMqk) |
+| ドスパラ浦添城間店 | 4.3 | ±0 | 252 | +4 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJHT92bQhr5TQRxaxA-Gv839o) |
 | ドスパラ盛岡都南店 | 4.2 | ±0 | 237 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJhXgcpUKdhV8RIJrw03vf6Jk) |
 | ドスパラ富士青葉店 | 4.6 | ±0 | 229 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJcYMqJuArGmARk0upS-xyHcQ) |
-| ドスパラ水戸赤塚店 | 4.1 | ±0 | 228 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ7T6CrCQjImAR7UvD8X9V2lI) |
-| ドスパラ富山本郷店 | 4.5 | ±0 | 204 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ25gQlZaR918RSj9ih_Nf9Hg) |
+| ドスパラ水戸赤塚店 | 4.1 | ±0 | 228 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ7T6CrCQjImAR7UvD8X9V2lI) |
+| ドスパラ富山本郷店 | 4.5 | ±0 | 207 | +3 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ25gQlZaR918RSj9ih_Nf9Hg) |
 | ドスパラ甲府飯田店 | 4.3 | ±0 | 184 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJPbVi7S_3G2ARkDt1ZKY-XC0) |
-| ドスパラ松山環状枝松店 | 4.2 | ±0 | 176 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJI9nuXo3nTzURNq1ahkECCVo) |
-| ドスパラ堺七道店 | 4.4 | ±0 | 167 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ8dw1GsvdAGARBSK5ys45Yc8) |
+| ドスパラ松山環状枝松店 | 4.2 | ±0 | 177 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJI9nuXo3nTzURNq1ahkECCVo) |
+| ドスパラ堺七道店 | 4.4 | ±0 | 169 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ8dw1GsvdAGARBSK5ys45Yc8) |
 | ドスパラ白山フェアモール松任店 | 4.2 | ±0 | 155 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJN5D-2aJL-F8RdfsmQwb3FxA) |
-| ドスパラ郡山安積店 | 4.2 | ±0 | 154 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJXZe0BlFrIGARyCaBWczdrfI) |
+| ドスパラ郡山安積店 | 4.2 | ±0 | 154 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJXZe0BlFrIGARyCaBWczdrfI) |
 | ドスパラ姫路MEGAドン・キホーテ広畑店 | 4.3 | ±0 | 145 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJeVhbkOznVDUR6PR_Zwj9gfU) |
 | ドスパラ静岡東瀬名店 | 4.7 | ±0 | 141 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJwfyaO8M1GmARjgyDGO3zfak) |
-| ドスパラ徳島住吉店 | 4.6 | ±0 | 132 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJx3ucAdNtUzURyE_7DIcYsFk) |
+| ドスパラ徳島住吉店 | 4.6 | ±0 | 138 | +6 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJx3ucAdNtUzURyE_7DIcYsFk) |
 | ドスパラフレスポ山形北店 | 4.7 | ±0 | 123 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJiVpVba3Ji18RazYGc7Jchuo) |
 | ドスパラ長野稲里店 | 4.1 | ±0 | 122 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ3z3kq8qFHWARiwfsiOMZDrA) |
-| ドスパラ鹿児島アクロスプラザ与次郎店 | 4.4 | ±0 | 95 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJpTdCGmJhPjURLrNMTbKBdPg) |
+| ドスパラ鹿児島アクロスプラザ与次郎店 | 4.4 | ±0 | 99 | +4 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJpTdCGmJhPjURLrNMTbKBdPg) |
+| ドスパラ福井日之出店 | 4.3 | ±0 | 87 | +4 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJL2kzxLm_-F8Rni1CRqOrajo) |
 | ドスパラ大分光吉インター店 | 4.2 | ±0 | 83 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJg1ToT1KZRjURmFBGl0kIFxM) |
-| ドスパラ福井日之出店 | 4.3 | ±0 | 83 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJL2kzxLm_-F8Rni1CRqOrajo) |
 | ドスパラ津ラッツ店 | 3.9 | ±0 | 78 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJQ0LiQk1zBGARhU7fZnCbeyg) |
 | ドスパラ熊本浜線店 | 4.1 | ±0 | 78 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJF1behgvzQDURi9f21IAIDLc) |
-| ドスパラ宮崎恒久店 | 4.2 | +0.1 | 58 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJJc_hcY-3ODURgP2ILE9yGw4) |
+| ドスパラ宮崎恒久店 | 4.2 | ±0 | 59 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJJc_hcY-3ODURgP2ILE9yGw4) |
 
 </details>
 
@@ -196,30 +198,30 @@ xychart-beta
 |---|--:|--:|--:|--:|---|
 | パソコン工房 秋葉原本店 | 3.9 | ±0 | 941 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJQf-fxR2MGGARFljBOYSQuZc) |
 | パソコン工房 大阪日本橋店 | 3.8 | ±0 | 893 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJgfr2QWjnAGARSiaU15Bbx2c) |
-| パソコン工房 グッドウィル 那覇新都心店 | 4.0 | ±0 | 673 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ2VjyQNpr5TQRSWKtjGmNJzc) |
-| パソコン工房 グッドウィル 名古屋大須店 | 3.6 | ±0 | 607 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJz8IdwsxwA2ARP4sJKMUZQo0) |
+| パソコン工房 グッドウィル 那覇新都心店 | 4.0 | ±0 | 674 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ2VjyQNpr5TQRSWKtjGmNJzc) |
+| パソコン工房 グッドウィル 名古屋大須店 | 3.6 | ±0 | 607 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJz8IdwsxwA2ARP4sJKMUZQo0) |
 | パソコン工房 仙台泉店 | 3.7 | ±0 | 567 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJFTB5eOiGiV8RpDm7Dc07EkE) |
 | パソコン工房 グッドウィル 岐阜茜部店 | 3.6 | ±0 | 518 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ__8vSyuvA2AROuKNgoU7BoU) |
 | パソコン工房 グッドウィル 北谷店 | 4.0 | ±0 | 506 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ70N7TQYT5TQRs-6IMkgbdzY) |
 | パソコン工房 グッドウィル 豊橋店 | 3.8 | ±0 | 497 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJf_5cZBnSBGAR-HbNiAuvPvg) |
 | パソコン工房 グッドウィル 刈谷店 | 3.6 | ±0 | 484 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJaQXOeyGdBGARg51sNky48uM) |
 | パソコン工房 大津店 | 3.7 | ±0 | 484 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJweigPXJtAWARt7xGeB7SItQ) |
-| パソコン工房 宇都宮店 | 3.9 | ±0 | 478 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJO5rK62tnH2AR-YlPXrUS5Dw) |
+| パソコン工房 宇都宮店 | 3.9 | ±0 | 479 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJO5rK62tnH2AR-YlPXrUS5Dw) |
 | パソコン工房 熊本店 | 3.7 | ±0 | 478 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJE83vy5r0QDURIvqMtaNYN8U) |
-| パソコン工房 山形店 | 3.9 | ±0 | 468 | -1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJtcEHCjy2i18RV9cx5wmColw) |
+| パソコン工房 山形店 | 3.9 | ±0 | 469 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJtcEHCjy2i18RV9cx5wmColw) |
 | パソコン工房 伊丹店 | 3.6 | ±0 | 467 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ6-LJLeDwAGARY9sZ3ACg0Gc) |
 | パソコン工房 グッドウィル 岡崎店 | 3.7 | ±0 | 445 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ_WBS1GK9BGARDUXNfVLYG6I) |
 | パソコン工房 広島商工センター店 | 3.8 | ±0 | 429 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ48pdATWjWjURU44gCdlZ1CQ) |
-| パソコン工房 グッドウィル 豊田店 | 3.6 | ±0 | 416 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ-_j5n5OfBGARHk9iLpXVnoU) |
+| パソコン工房 グッドウィル 豊田店 | 3.6 | ±0 | 417 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ-_j5n5OfBGARHk9iLpXVnoU) |
 | パソコン工房 グッドウィル 津店 | 3.8 | ±0 | 408 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ0WKUIKsSBGARNgEidkEmnJo) |
-| パソコン工房 岡山南店 | 3.8 | ±0 | 407 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ26jrjZz4UzUROjOamVUrEa0) |
+| パソコン工房 岡山南店 | 3.8 | ±0 | 408 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ26jrjZz4UzUROjOamVUrEa0) |
 | パソコン工房 加古川店 | 3.5 | ±0 | 405 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJEfqhiO3XVDUR_q18r7qRfg4) |
 | パソコン工房 奈良店 | 3.7 | ±0 | 404 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJz4c3T2Y6AWARz6SDrf2hKnw) |
 | パソコン工房 枚方店 | 3.6 | ±0 | 396 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJpeiAxgwcAWARqqxc9Fu18c8) |
 | パソコン工房 堺店 | 3.7 | ±0 | 377 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJz1Kzb6XbAGARMzuC3QcDo3s) |
 | パソコン工房 旭川店 | 4.0 | ±0 | 375 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJDdAWd5TmDF8RX6ACEIGYF5U) |
 | パソコン工房 グッドウィル 四日市店 | 3.8 | ±0 | 353 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJgzashLuOA2AR1MSMsy1E4y4) |
-| パソコン工房 札幌美しが丘店 | 3.5 | ±0 | 344 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJszCu4yXVdF8R6-rR9MA-qAQ) |
+| パソコン工房 札幌美しが丘店 | 3.5 | ±0 | 345 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJszCu4yXVdF8R6-rR9MA-qAQ) |
 | パソコン工房 福岡南店 | 3.7 | ±0 | 340 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJq6qqqouQQTURiQdV3yRM4SA) |
 | パソコン工房 福島店 | 3.7 | ±0 | 326 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJjXkPv6OIil8RaW4kQ0Rbp-0) |
 | パソコン工房 金沢南店 | 3.6 | ±0 | 320 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJR2QBpxs1-F8RBw29kkOPRx8) |
@@ -240,8 +242,8 @@ xychart-beta
 | パソコン工房 大分店 | 3.9 | ±0 | 265 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJtfWYM6-YRjURKcKMdhj6uYc) |
 | パソコン工房 松江店 | 3.8 | ±0 | 255 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJxTjcgFoEVzURy0ujBzgKgcs) |
 | パソコン工房 八幡店 | 3.9 | ±0 | 247 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJl9dj3L7OQzURlpxqc4iyVCs) |
+| パソコン工房 和歌山店 | 3.7 | ±0 | 238 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJyRCAJOayAGARaw381n0jSsU) |
 | パソコン工房 姫路店 | 3.7 | ±0 | 238 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJd8oms-ngVDURmu9HvLMYHQo) |
-| パソコン工房 和歌山店 | 3.7 | ±0 | 237 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJyRCAJOayAGARaw381n0jSsU) |
 | パソコン工房 岸和田店 | 3.7 | ±0 | 235 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ2QFYmFfPAGARUTiUN02WDTc) |
 | パソコン工房 徳島店 | 3.6 | ±0 | 221 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJw9HLPKsSUzURD6ukMcAvlNw) |
 | パソコン工房 宮崎店 | 3.6 | ±0 | 192 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJq6YX9lO3ODURTZ6-JoBWUTw) |
@@ -268,33 +270,33 @@ xychart-beta
 | 店舗 | ★ | 前回比★ | 口コミ | 前回比件数 | 地図 |
 |---|--:|--:|--:|--:|---|
 | アプライド博多店 | 4.4 | ±0 | 1,432 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJren2CiuQQTURn_xsZs8L2nU) |
-| アプライド熊本店 | 4.3 | ±0 | 1,244 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJbZrXT3XxQDUR1Q2sAqG9J5A) |
+| アプライド熊本店 | 4.3 | ±0 | 1,245 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJbZrXT3XxQDUR1Q2sAqG9J5A) |
 | アプライド 姫路店 | 4.3 | ±0 | 1,195 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJScAv92bgVDURAZnlca94xaY) |
-| アプライド 宮崎店 | 4.5 | ±0 | 1,174 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJY_sKV0a3ODURQihPAyWTaVc) |
-| アプライド和歌山店 | 4.5 | ±0 | 1,134 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJa-cOsyezAGARYpP2mzlEz4I) |
-| アプライド倉敷店 | 4.3 | ±0 | 1,079 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJzSsNZK1XUTURfRzMvJpT-DQ) |
+| アプライド 宮崎店 | 4.5 | ±0 | 1,174 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJY_sKV0a3ODURQihPAyWTaVc) |
+| アプライド和歌山店 | 4.5 | ±0 | 1,135 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJa-cOsyezAGARYpP2mzlEz4I) |
+| アプライド倉敷店 | 4.3 | ±0 | 1,080 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJzSsNZK1XUTURfRzMvJpT-DQ) |
 | アプライド一宮店 | 4.3 | ±0 | 1,077 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJb20Hr4QKA2AROdVePw93aXU) |
 | アプライド松山店 | 4.3 | ±0 | 1,045 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJkdLpi1nvTzUR7qDYuUmYXzk) |
 | アプライド岡山店 | 4.4 | ±0 | 1,030 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJFYEbR7sHVDURT8LTxkerrxE) |
 | アプライド 広島西店 | 4.1 | ±0 | 1,009 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJu_lqG6OYWjUR6wKcSw7jRw8) |
 | アプライド南福岡店 | 4.2 | ±0 | 967 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ_yIIQeOQQTURqxqp9VYScHw) |
-| アプライド京都店 | 4.4 | ±0 | 928 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJSSl6lE4GAWAR83ZI7aQcKT0) |
+| アプライド京都店 | 4.4 | ±0 | 935 | +7 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJSSl6lE4GAWAR83ZI7aQcKT0) |
 | アプライド 金沢店 | 4.4 | ±0 | 893 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ___vYQg1-F8R8xKdE1NidqA) |
-| アプライド静岡店 | 4.3 | ±0 | 868 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ1ajrOuI1GmARV76ysCLtmCo) |
+| アプライド静岡店 | 4.3 | ±0 | 870 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ1ajrOuI1GmARV76ysCLtmCo) |
 | アプライド鹿児島店 | 4.5 | ±0 | 862 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJexah9UhnPjUR4-TLoiKVH8I) |
 | アプライド高槻店 | 4.2 | ±0 | 857 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJO3mx9SIdAWAR2f4XqNZYOZY) |
 | アプライド春日井店 | 4.3 | ±0 | 822 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJgyXuPoptA2ARdeREbe2dCDg) |
 | アプライド 福山店 | 4.2 | ±0 | 772 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJI0DUuvUQUTURbktlirjSNog) |
 | アプライド 高松店 | 4.2 | ±0 | 745 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJGSjK2rTrUzUR37bZdT5jX1Q) |
-| アプライド久留米店 | 4.1 | ±0 | 738 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJcx2VmmmkQTUR9yVHz6z90lg) |
+| アプライド久留米店 | 4.1 | ±0 | 740 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJcx2VmmmkQTUR9yVHz6z90lg) |
 | アプライド大分店 | 4.1 | ±0 | 735 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJO3U8im2fRjURy92iCDmnPmA) |
 | アプライド西福岡店 | 4.4 | ±0 | 669 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJKzDy9HyTQTURLx2DZHTACiY) |
 | アプライド小倉店 | 4.2 | ±0 | 666 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJNTXJeFW_QzUR0TiLmoQ_e8Y) |
-| アプライド高知店 | 4.2 | ±0 | 641 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJrxzEmf8bTjURzu68pRU4040) |
+| アプライド高知店 | 4.2 | ±0 | 642 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJrxzEmf8bTjURzu68pRU4040) |
 | アプライド尾張旭店 | 4.3 | ±0 | 611 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJh9_RklhvA2ARdX96KJl5Tjo) |
 | アプライド黒崎店 | 4.3 | ±0 | 608 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ34Wxv9_IQzURmu6tivGDDqA) |
-| アプライド仙台店 | 4.8 | ±0 | 306 | +3 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJWeCccjQnil8RaJR1dau9jAM) |
-| アプライド豊田店 | 4.6 | ±0 | 145 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJD50FOGChBGARcLAgazxIv_A) |
+| アプライド仙台店 | 4.8 | ±0 | 311 | +5 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJWeCccjQnil8RaJR1dau9jAM) |
+| アプライド豊田店 | 4.6 | ±0 | 154 | +9 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJD50FOGChBGARcLAgazxIv_A) |
 
 </details>
 
@@ -305,7 +307,7 @@ xychart-beta
 | ソフマップ 池袋店 | 3.7 | ±0 | 2,706 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJs7jnLWaNGGARekLSARiXC2k) |
 | ソフマップ AKIBA アミューズメント館 | 4.0 | ±0 | 1,742 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJC_DlDx2MGGARuHyf3pU7GHQ) |
 | ソフマップ 神戸ハーバーランド店 | 3.6 | ±0 | 1,479 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJs8WTSgePAGARCygqm_coqsE) |
-| ソフマップ AKIBA パソコン・デジタル館 | 3.9 | ±0 | 1,420 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJZYsluR2MGGAR1djuzJefoZ8) |
+| ソフマップ AKIBA パソコン・デジタル館 | 3.9 | ±0 | 1,422 | +2 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJZYsluR2MGGAR1djuzJefoZ8) |
 | ソフマップ 大宮店 | 3.5 | ±0 | 1,054 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJAyHbC0PBGGARHjzvk1lhVnk) |
 | ソフマップ 川越店 | 3.6 | ±0 | 788 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ23jvi1naGGAROAkbeYpfCno) |
 | ソフマップ 新宿店 | 3.5 | ±0 | 537 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJ__9LB9GMGGARum5uDqwns8E) |
@@ -325,12 +327,12 @@ xychart-beta
 
 | 店舗 | ★ | 前回比★ | 口コミ | 前回比件数 | 地図 |
 |---|--:|--:|--:|--:|---|
-| TSUKUMO eX. | 4.3 | ±0 | 2,236 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJgQyR6x2MGGARCAAu-aDuP-Q) |
+| TSUKUMO eX. | 4.3 | ±0 | 2,237 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJgQyR6x2MGGARCAAu-aDuP-Q) |
 | ツクモ パソコン本店 | 4.2 | ±0 | 1,890 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJKQu5-ByMGGARhEp1AWYKOjg) |
-| ツクモ名古屋1号店 | 4.4 | ±0 | 1,326 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJo9ltgMtwA2ARXzb7KMG7lvY) |
-| ツクモパソコン本店リユース館 | 4.1 | ±0 | 501 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJg0UNqR2MGGARE_t5jSKJsrA) |
-| ツクモLABI1なんば店 | 4.3 | ±0 | 442 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJW-hkbU3nAGARbeBAf7uZBg4) |
+| ツクモ名古屋1号店 | 4.4 | ±0 | 1,327 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJo9ltgMtwA2ARXzb7KMG7lvY) |
+| ツクモパソコン本店リユース館 | 4.1 | ±0 | 502 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJg0UNqR2MGGARE_t5jSKJsrA) |
+| ツクモLABI1なんば店 | 4.3 | ±0 | 443 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJW-hkbU3nAGARbeBAf7uZBg4) |
 | ツクモ デジタル・モバイル館 | 4.3 | ±0 | 86 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJK33ffcxwA2AR8zF_RO_NAbc) |
-| ツクモ福岡店 | 4.4 | ±0 | 12 | ±0 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJX34yx1aRQTURVjMKg6nsyw0) |
+| ツクモ福岡店 | 4.5 | +0.1 | 13 | +1 | [開く](https://www.google.com/maps/place/?q=place_id:ChIJX34yx1aRQTURVjMKg6nsyw0) |
 
 </details>
