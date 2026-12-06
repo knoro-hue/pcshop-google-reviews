@@ -121,6 +121,9 @@ def collect():
     if not stores:
         sys.exit("data/stores.csv がありません。先に discover を実行してください")
     today = datetime.datetime.now(JST).date().isoformat()
+    if used_this_month(today) > 0:
+        print(f"SKIP: {today} は取得済み")
+        return
     used = used_this_month(today[:7])
     if used + len(stores) > MONTHLY_LIMIT:
         print(f"SKIP: 今月 {used} 件使用済み。{len(stores)} 件追加すると上限 {MONTHLY_LIMIT} を超える")
