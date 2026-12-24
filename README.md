@@ -13,7 +13,7 @@ Google Places API (New) で毎週取得し、`data/reviews.csv` に追記する�
 5. GitHub Settings → Secrets and variables → Actions → `GOOGLE_MAPS_API_KEY` を登録
 6. Actions → google-reviews → Run workflow（mode=discover）で店舗一覧作成
 7. `data/stores.csv` を確認し、無関係な店舗は `active` を `0` に
-8. 以降、毎週月曜 09:17 JST に自動で collect
+8. 以降、毎週月曜 00:17 JST に自動で collect（口コミトラッカーへの反映は月曜 02:46 頃）
 
 ## 無料枠対策
 - `MONTHLY_LIMIT`（既定 950）を超える回は collect を自動スキップ
