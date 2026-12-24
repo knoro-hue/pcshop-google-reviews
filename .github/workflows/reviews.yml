@@ -2,7 +2,7 @@ name: google-reviews
 
 on:
   schedule:
-    - cron: "17 0 * * 1"   # 毎週月曜 09:17 JST
+    - cron: "17 15 * * 0"  # 毎週月曜 00:17 JST（日曜 15:17 UTC）
   workflow_dispatch:
     inputs:
       mode:
